@@ -1,3 +1,12 @@
+<!-- repo-header:start (added 28 Nov 2026 tidy-up; safe to remove) -->
+> [!NOTE]
+> **Family:** SnapSpace safety gate · **Status:** Finished, tests pass
+>
+> SnapSpace dated public prior-art notes for AI agent governance. Public.
+>
+> All repos are listed in one place: [START HERE](https://github.com/jcousins118-zipco2/Engineering-Estate/blob/main/START-HERE.md)
+<!-- repo-header:end -->
+
 # SnapSpaceOS — Defensive Publications
 
 Dated, citable prior art for deterministic AI agent governance. These documents establish publication dates for SnapSpaceOS implementations.
